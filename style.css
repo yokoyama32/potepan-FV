@@ -1,0 +1,290 @@
+.hamburger {
+    display: none;
+}
+
+.mobile-visual {
+    display: none;
+}
+
+body {
+    margin: 0;
+    color: #333333;
+    font-family:
+        "游ゴシック", YuGothic,
+        "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro",
+        "メイリオ", Meiryo,
+        "ＭＳ Ｐゴシック", "MS PGothic",
+        sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.header {
+    position: relative;
+    background-color: #ffffff;
+    display: grid;
+    width: 100%;
+    height: 70px;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+    z-index: 10;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin: 0 36px;
+    min-width: 0;
+}
+
+.logo {
+    flex-shrink: 0;
+}
+
+.logo img {
+    display: block;
+    height: 18px;
+    width: auto;
+}
+
+.menu{
+    margin-left: auto;
+}
+
+.menu ul {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 10px;
+}
+
+.menu a {
+    text-decoration: none;
+}
+
+.menu p {
+    margin: 0;
+    color: #333333;
+    font-weight: 700;
+}
+
+.EN {
+    font-family: "Lato", sans-serif;
+    font-size: 12px;
+    line-height: 14.4px;
+    text-align: center;
+}
+
+.JP {
+    font-size: 10px;
+}
+
+.btn a {
+    background-color: #f79214;
+    border-radius: 38px;
+    width: 148px;
+    height: 40px;
+    transition: opacity 0.2s ease;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.btn a:hover {
+    opacity: 0.8;
+}
+
+.btn p {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.img {
+    position: relative;
+    width: 100%;
+    height: 650px;
+    z-index: 0;
+}
+
+.img-file img {
+    position: absolute;
+    height: auto;
+}
+
+.left-rectangle {
+    width: 348px;
+    top: -70px;
+    left: 0;
+}
+
+.fill-rectangle {
+    width: 527px;
+    top: 84px;
+    left: -70px;
+}
+
+.main-visual {
+    width: 775px;
+    top: -70px;
+    right: 0;
+}
+
+.right-rectangle {
+    width: 348px;
+    right: 0;
+    bottom: 70px;
+}
+
+.fv-inner {
+    width: calc(100% - 72px);
+    max-width: 1040px;
+    margin-inline: auto;
+    padding-top: 219px;
+}
+
+.fv-content {
+    position: relative;
+    width: fit-content;
+    max-width: 100%;
+    z-index: 1;
+}
+
+.badge {
+    position: absolute;
+    width: 204px;
+    top: -105px;
+    right: -150px;
+}
+
+.text {
+    margin: 0 0 16px;
+    font-family: "Lato", sans-serif;
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 63px;
+}
+
+.text-note {
+    margin: 16px 0 0;
+    font-size: 12px;
+    line-height: 16px;
+}
+
+.btn2 a {
+    background-color: #f79214;
+    border-radius: 30px;
+    width: 100%;
+    height: 64px;
+    transition: opacity 0.2s ease;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+.btn2 a:hover {
+    opacity: 0.8;
+}
+
+.btn2 p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+@media (max-width: 1080px) {
+    .menu,
+    .btn {
+        display: none;
+    }
+
+    .hamburger {
+        margin-left: auto;
+        display: block;
+        position: relative;
+        width: 24px;
+        height: 17px;
+        cursor: pointer;
+    }
+
+    .hamburger span {
+        display: block;
+        position: absolute;
+        left: 0;
+        top: 50%;
+        width: 100%;
+        height: 2px;
+        border-radius: 10px;
+        background-color: #a2a2a4;
+    }
+
+    .hamburger span:first-child {
+        top: 0;
+    }
+    
+    .hamburger span:last-child {
+        top: 100%;
+    }
+
+}
+
+
+@media (max-width: 767px) {
+    .img {
+        height: auto;
+    }
+
+    .img-file {
+        display: none;
+    }
+
+    .mobile-visual {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin-bottom: 7px;
+    }
+
+    .fv-inner {
+        width: calc(100% - 32px);
+        max-width: none;
+        padding-top: 0;
+        padding-bottom: 20px;
+    }
+
+    .fv-content {
+        width: fit-content;
+    }
+
+    .text {
+        position: relative;
+        width: fit-content;
+        font-size: 22px;
+        line-height: 36px;
+    }
+
+    .text-note {
+        margin: 16px 0 0;
+        font-size: 12px;
+        line-height: 16px;
+    }
+
+    .badge {
+        width: 102px;
+        height: 102px;
+        top: -20px;
+        right: -110px;
+    }
+}
